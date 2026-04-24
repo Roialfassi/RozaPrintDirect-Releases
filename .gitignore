@@ -1,0 +1,18 @@
+# Release binaries are uploaded as GitHub Release assets, not committed.
+dist/
+*.exe
+*.zip
+*.msi
+
+# Never publish Firebase or local machine credentials.
+firebase-credentials.json
+firebase-credentials.enc
+secret.txt
+*.key
+*.pem
+
+# Local OS/editor noise.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
