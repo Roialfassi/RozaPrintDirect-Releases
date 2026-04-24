@@ -6,19 +6,15 @@ This repo is intentionally small. Do not commit `RozaPrintDirect.exe` into Git.
 Upload the executable as a GitHub Release asset instead, then point Firestore
 `releases/{channel}` at the asset URL.
 
-## Current staged asset
-
-Local file:
+## Release asset
 
 ```text
-dist/v1.6.0/RozaPrintDirect.exe
+https://github.com/Roialfassi/RozaPrintDirect-Releases/releases/download/v1.6.0/RozaPrintDirect.exe
 ```
 
-SHA256:
-
-```text
-f09b514dde4ba6e8d8f11fb5160c9e75016f686f2a065dc09a9451b920cb5f92
-```
+The SHA256 checksum is intentionally kept in the updater manifest, not in this
+README. The checksum is not a secret; it lets the agent reject a corrupted or
+wrong executable before swapping versions.
 
 ## Manual GitHub release flow
 
@@ -29,8 +25,8 @@ f09b514dde4ba6e8d8f11fb5160c9e75016f686f2a065dc09a9451b920cb5f92
 5. Copy the asset URL.
 6. Update Firestore `releases/stable` using the manifest template in `manifests/`.
 
-Expected asset URL shape:
+Current asset URL:
 
 ```text
-https://github.com/<owner>/<repo>/releases/download/v1.6.0/RozaPrintDirect.exe
+https://github.com/Roialfassi/RozaPrintDirect-Releases/releases/download/v1.6.0/RozaPrintDirect.exe
 ```

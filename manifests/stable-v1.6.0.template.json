@@ -1,6 +1,6 @@
 {
   "version": "1.6.0",
-  "downloadUrl": "https://github.com/<owner>/<repo>/releases/download/v1.6.0/RozaPrintDirect.exe",
+  "downloadUrl": "https://github.com/Roialfassi/RozaPrintDirect-Releases/releases/download/v1.6.0/RozaPrintDirect.exe",
   "sha256": "f09b514dde4ba6e8d8f11fb5160c9e75016f686f2a065dc09a9451b920cb5f92",
   "minPreviousVersion": "1.0.0",
   "notes": "Initial public updater release asset"
